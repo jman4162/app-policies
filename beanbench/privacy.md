@@ -56,5 +56,5 @@ BeanBench does not knowingly collect personal information from children.
 
 If you have questions about this Privacy Policy:
 
-- **Email**: jah70@vt.edu
+- **Email**: hello@beanbench.coffee
 - **GitHub**: [github.com/jman4162](https://github.com/jman4162)

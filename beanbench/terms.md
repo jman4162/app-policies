@@ -142,4 +142,4 @@ These Terms are governed by the laws of Washington State, USA, without regard to
 
 ## 13. Contact
 
-Questions about these Terms? Contact us at jah70@vt.edu.
+Questions about these Terms? Contact us at hello@beanbench.coffee.

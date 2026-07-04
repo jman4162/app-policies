@@ -1,6 +1,6 @@
 # Terms of Service for Neon Drop
 
-**Last updated:** January 28, 2026
+**Last updated:** July 3, 2026
 
 ## Agreement to Terms
 
@@ -26,7 +26,7 @@ You agree not to:
 
 ## Intellectual Property
 
-All content, features, and functionality of Neon Drop, including but not limited to text, graphics, logos, icons, images, audio, and software, are the exclusive property of John Hodge and are protected by copyright, trademark, and other intellectual property laws.
+All content, features, and functionality of Neon Drop, including but not limited to text, graphics, logos, icons, images, audio, and software, are the exclusive property of Mount Si Labs LLC and are protected by copyright, trademark, and other intellectual property laws.
 
 ## In-App Purchases
 
@@ -38,7 +38,7 @@ THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, E
 
 ## Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOHN HODGE SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES RESULTING FROM:
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, MOUNT SI LABS LLC SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES RESULTING FROM:
 
 - Your use or inability to use the app
 - Any unauthorized access to or use of our servers and/or any personal information stored therein
@@ -47,7 +47,7 @@ TO THE MAXIMUM EXTENT PERMITTED BY LAW, JOHN HODGE SHALL NOT BE LIABLE FOR ANY I
 
 ## Indemnification
 
-You agree to indemnify and hold harmless John Hodge from any claims, damages, losses, liabilities, and expenses (including attorneys' fees) arising out of or related to your use of the app or violation of these Terms.
+You agree to indemnify and hold harmless Mount Si Labs LLC from any claims, damages, losses, liabilities, and expenses (including attorneys' fees) arising out of or related to your use of the app or violation of these Terms.
 
 ## Modifications to Terms
 
@@ -59,7 +59,7 @@ We may terminate or suspend your access to the app immediately, without prior no
 
 ## Governing Law
 
-These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of law provisions.
+These Terms are governed by the laws of Washington State, USA, without regard to conflict of law principles.
 
 ## Severability
 
@@ -67,7 +67,7 @@ If any provision of these Terms is found to be unenforceable or invalid, that pr
 
 ## Entire Agreement
 
-These Terms of Service, together with our Privacy Policy, constitute the entire agreement between you and John Hodge regarding the use of the app.
+These Terms of Service, together with our Privacy Policy, constitute the entire agreement between you and Mount Si Labs LLC regarding the use of the app.
 
 ## Contact Us
 
@@ -77,4 +77,4 @@ If you have any questions about these Terms of Service, please contact us at:
 
 ---
 
-© 2026 John Hodge. All rights reserved.
+© 2026 Mount Si Labs LLC. All rights reserved.

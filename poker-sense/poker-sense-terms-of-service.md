@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last Updated:** March 5, 2026
+**Last Updated:** July 3, 2026
 
 Please read these Terms of Service ("Terms") carefully before using Poker Sense ("the App"). By downloading or using the App, you agree to these Terms.
 
@@ -50,7 +50,7 @@ This App is licensed to you under Apple's standard Licensed Application End User
 
 ## 6. Intellectual Property
 
-All content in the App — including but not limited to software, AI models, coaching algorithms, graphics, UI design, and text — is the intellectual property of the developer and is protected by applicable copyright and intellectual property laws. You may not copy, modify, distribute, or reverse-engineer any part of the App.
+All content in the App — including but not limited to software, AI models, coaching algorithms, graphics, UI design, and text — is the intellectual property of Mount Si Labs LLC and is protected by applicable copyright and intellectual property laws. You may not copy, modify, distribute, or reverse-engineer any part of the App.
 
 ## 7. No Guarantee of Poker Success
 
@@ -62,7 +62,7 @@ The App is provided "as is" without warranties of any kind, express or implied. 
 
 ## 9. Limitation of Liability
 
-To the maximum extent permitted by law, the developer shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App. The developer's total liability shall not exceed the amount you paid for the App in the 12 months preceding the claim.
+To the maximum extent permitted by law, Mount Si Labs LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App. Mount Si Labs LLC's total liability shall not exceed the amount you paid for the App in the 12 months preceding the claim.
 
 ## 10. No External Gambling
 
@@ -80,10 +80,10 @@ The developer reserves the right to modify these Terms at any time. Updated Term
 
 ## 12. Governing Law
 
-These Terms are governed by the laws of the United States. Any disputes shall be resolved in the courts of competent jurisdiction.
+These Terms are governed by the laws of Washington State, USA, without regard to conflict of law principles. Any disputes shall be resolved in the courts of competent jurisdiction in Washington State.
 
 ## 13. Contact
 
 For questions about these Terms, please contact:
 
-**Email:** jhodge007@gmail.com
+**Email:** jah70@vt.edu

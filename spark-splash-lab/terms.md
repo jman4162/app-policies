@@ -1,8 +1,8 @@
 # Terms of Service for Spark & Splash Lab
 
-**Last updated: February 23, 2026**
+**Last updated: July 3, 2026**
 
-By using Spark & Splash Lab ("the App"), you agree to these Terms of Service.
+By using Spark & Splash Lab ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us").
 
 ---
 
@@ -38,7 +38,7 @@ The App does not allow users to create, upload, or share content. All content wi
 
 ## 5. Intellectual Property
 
-The App, including its design, code, illustrations, animations, and educational content, is owned by us and protected by intellectual property laws. You may not copy, modify, distribute, or create derivative works from our content without permission.
+The App, including its design, code, illustrations, animations, and educational content, is owned by Mount Si Labs LLC and protected by intellectual property laws. You may not copy, modify, distribute, or create derivative works from our content without permission.
 
 ---
 
@@ -82,7 +82,7 @@ We may update these Terms from time to time. Continued use of the App after chan
 
 ## 11. Governing Law
 
-These Terms are governed by the laws of the Commonwealth of Virginia, USA, without regard to conflict of law principles.
+These Terms are governed by the laws of Washington State, USA, without regard to conflict of law principles.
 
 ---
 

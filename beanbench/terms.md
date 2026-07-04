@@ -1,8 +1,8 @@
 # Terms of Service for BeanBench
 
-**Last updated: January 20, 2026**
+**Last updated: July 3, 2026**
 
-By using BeanBench ("the App"), you agree to these Terms of Service.
+By using BeanBench ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us").
 
 ---
 
@@ -70,7 +70,7 @@ We may remove content that violates these guidelines.
 
 ### 5.1 Our Content
 
-The App, including its design, code, recipes, and branding, is owned by us and protected by intellectual property laws. You may not copy, modify, or distribute our content without permission.
+The App, including its design, code, recipes, and branding, is owned by Mount Si Labs LLC and protected by intellectual property laws. You may not copy, modify, or distribute our content without permission.
 
 ### 5.2 Recipe Attribution
 
@@ -142,4 +142,4 @@ These Terms are governed by the laws of Washington State, USA, without regard to
 
 ## 13. Contact
 
-Questions about these Terms? Contact us at hello@beanbench.coffee.
+Questions about these Terms? Contact us at jah70@vt.edu.

@@ -1,6 +1,6 @@
 # Privacy Policy for Neon Drop
 
-**Last updated:** January 28, 2026
+**Last updated:** July 3, 2026
 
 ## Summary
 
@@ -8,7 +8,7 @@ Neon Drop does not collect, store, or share any personal data. Your privacy is f
 
 ## Introduction
 
-Neon Drop ("we", "our", or "the app") is a four-in-a-row strategy game developed by John Hodge. This privacy policy explains how we handle your information when you use our mobile application.
+Neon Drop ("we", "our", or "the app") is a four-in-a-row strategy game developed by Mount Si Labs LLC, a Washington limited liability company. This privacy policy explains how we handle your information when you use our mobile application.
 
 ## Data Collection
 
@@ -63,4 +63,4 @@ If you have any questions about this privacy policy, please contact us at:
 
 ---
 
-© 2026 John Hodge. All rights reserved.
+© 2026 Mount Si Labs LLC. All rights reserved.

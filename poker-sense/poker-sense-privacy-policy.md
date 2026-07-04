@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Last Updated:** March 5, 2026
+**Last Updated:** July 3, 2026
 
-Poker Sense ("the App") is developed by an independent developer. This Privacy Policy describes how the App handles your information.
+Poker Sense ("the App") is developed by Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us"). This Privacy Policy describes how the App handles your information.
 
 ## Summary
 
@@ -25,7 +25,7 @@ The App stores game data (hand histories, coaching analytics, drill results, and
 
 - Never leaves your device
 - Is not transmitted to any server
-- Is not accessible to the developer or any third party
+- Is not accessible to us or any third party
 - Can be deleted at any time by clearing app data in Settings or uninstalling the App
 
 ## Subscriptions
@@ -55,4 +55,4 @@ If this Privacy Policy is updated, the revised version will be posted here with 
 
 If you have questions about this Privacy Policy, please contact:
 
-**Email:** jhodge007@gmail.com
+**Email:** jah70@vt.edu

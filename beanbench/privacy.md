@@ -1,8 +1,8 @@
 # Privacy Policy for BeanBench
 
-**Last updated: January 23, 2026**
+**Last updated: July 3, 2026**
 
-BeanBench ("we", "our", or "us") is a specialty coffee logging and discovery app. This Privacy Policy explains how we collect, use, and protect your information.
+BeanBench ("we", "our", or "us") is a specialty coffee logging and discovery app owned and operated by Mount Si Labs LLC, a Washington limited liability company. This Privacy Policy explains how we collect, use, and protect your information.
 
 ## Summary
 
@@ -56,5 +56,5 @@ BeanBench does not knowingly collect personal information from children.
 
 If you have questions about this Privacy Policy:
 
-- **Email**: hello@beanbench.coffee
+- **Email**: jah70@vt.edu
 - **GitHub**: [github.com/jman4162](https://github.com/jman4162)

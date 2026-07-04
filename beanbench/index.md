@@ -10,4 +10,4 @@ BeanBench is a specialty coffee logging and discovery app for iOS.
 ## Links
 
 - [App Store](#) *(Coming Soon)*
-- [Support](mailto:hello@beanbench.coffee)
+- [Support](mailto:jah70@vt.edu)

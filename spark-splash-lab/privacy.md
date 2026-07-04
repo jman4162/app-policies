@@ -1,8 +1,8 @@
 # Privacy Policy for Spark & Splash Lab
 
-**Last updated: February 23, 2026**
+**Last updated: July 3, 2026**
 
-Spark & Splash Lab ("we", "our", or "us") is an educational physics app designed for children ages 4–5. This Privacy Policy explains how we handle information in the app.
+Spark & Splash Lab ("we", "our", or "us") is an educational physics app designed for children ages 4–5, owned and operated by Mount Si Labs LLC, a Washington limited liability company. This Privacy Policy explains how we handle information in the app.
 
 ## Summary
 

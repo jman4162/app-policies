@@ -1,6 +1,8 @@
 # Terms of Service for BeanBench
 
-**Last updated: July 3, 2026**
+**Last updated: November 23, 2026**
+
+Also published at [beanbench.coffee/terms](https://beanbench.coffee/terms/).
 
 By using BeanBench ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us").
 
@@ -19,6 +21,7 @@ BeanBench is a coffee logging and discovery app that allows you to:
 - Log and track your coffee brews
 - Save coffee beans, roasters, and grinder settings
 - Use guided brew timers and recipes
+- Optionally connect a Bluetooth scale or kettle (version 1.4 and later)
 - Rate coffees and drinks at local coffee shops
 - Optionally participate in community features (ratings, reviews)
 - Optionally receive personalized recommendations
@@ -114,6 +117,10 @@ Brewing outcomes depend on many factors (equipment, beans, technique). We do not
 
 Community ratings and reviews reflect user opinions and are not verified by us.
 
+### 8.4 Scales and Kettles
+
+Readings from a connected scale or kettle come from the device and can be delayed or wrong. The App can change a connected kettle's target temperature, but it never turns the kettle on. Follow the manufacturer's safety instructions for your kettle and scale. BeanBench is not affiliated with Acaia or Fellow.
+
 ---
 
 ## 9. Limitation of Liability
@@ -142,4 +149,4 @@ These Terms are governed by the laws of Washington State, USA, without regard to
 
 ## 13. Contact
 
-Questions about these Terms? Contact us at jah70@vt.edu.
+Questions about these Terms? Contact Mount Si Labs LLC at [hello@beanbench.coffee](mailto:hello@beanbench.coffee), or by mail at 522 W Riverside Ave Ste N, Spokane, WA 99201-0581.

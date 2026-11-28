@@ -1,10 +1,10 @@
 # Terms of Service for BeanBench
 
-**Last updated: November 23, 2026**
+**Last updated: November 27, 2026**
 
 Also published at [beanbench.coffee/terms](https://beanbench.coffee/terms/).
 
-By using BeanBench ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us").
+By using BeanBench ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us"). These Terms also cover the beanbench.coffee website, its calculators and other tools, and the BeanBench MCP server.
 
 ---
 
@@ -120,6 +120,10 @@ Community ratings and reviews reflect user opinions and are not verified by us.
 ### 8.4 Scales and Kettles
 
 Readings from a connected scale or kettle come from the device and can be delayed or wrong. The App can change a connected kettle's target temperature, but it never turns the kettle on. Follow the manufacturer's safety instructions for your kettle and scale. BeanBench is not affiliated with Acaia or Fellow.
+
+### 8.5 Health Information and Calculators
+
+The caffeine calculator and other tools on beanbench.coffee, the BeanBench MCP server, and our Learn articles are for education and general information only. They are not medical advice, they do not diagnose, treat, or prevent any condition, and nothing in them recommends how much caffeine you should have. Caffeine figures are estimates from published averages, not measurements of your drink or your body, and they can be wrong. Caffeine affects people differently, including during pregnancy, with heart or blood pressure conditions, and with some medications. Ask a doctor or other qualified health professional about your own situation, and do not delay or disregard medical advice because of something you read on BeanBench. Using these tools does not create a doctor-patient or other professional relationship with us.
 
 ---
 

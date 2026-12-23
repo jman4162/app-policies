@@ -1,6 +1,6 @@
 # Privacy Policy for Spark & Splash Lab
 
-**Last updated: July 3, 2026**
+**Last updated: December 22, 2026**
 
 Spark & Splash Lab ("we", "our", or "us") is an educational physics app designed for children ages 4–5, owned and operated by Mount Si Labs LLC, a Washington limited liability company. This Privacy Policy explains how we handle information in the app.
 
@@ -28,9 +28,9 @@ The app stores the following data locally on your device only:
 
 This data never leaves your device. We do not have access to it, and we do not operate any servers.
 
-### 1.3 Text-to-Speech
+### 1.3 Voice Narration
 
-The app uses Apple's built-in AVSpeechSynthesizer for voice narration. All speech processing happens on-device. No audio data is sent to any server.
+The narrator's voice is AI-generated. The recordings were made before release and ship inside the app. If a recording is missing, the app uses Apple's built-in on-device speech. No audio is recorded, and none is sent anywhere.
 
 ### 1.4 iCloud Backup
 
@@ -54,7 +54,7 @@ Spark & Splash Lab contains:
 
 - **No third-party SDKs** (no analytics, no ads, no tracking)
 - **No network requests** (the app works entirely offline)
-- **No external links** accessible to children (all external access is behind a parent gate)
+- **No external links** anywhere in the app
 
 ---
 
@@ -66,7 +66,7 @@ Spark & Splash Lab is specifically designed for children ages 4–5. We take chi
 - We do not require or allow account creation
 - There are no social features, chat, or user-generated content
 - There are no advertisements or in-app purchases
-- There are no external links accessible without passing a parent gate
+- There are no external links in the app
 - A parent gate (simple math problem) protects access to settings and the parent dashboard
 - Parents can mute audio and reset progress through the parent dashboard
 

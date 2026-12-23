@@ -1,6 +1,6 @@
 # Terms of Service for Spark & Splash Lab
 
-**Last updated: July 3, 2026**
+**Last updated: December 22, 2026**
 
 By using Spark & Splash Lab ("the App"), you agree to these Terms of Service with Mount Si Labs LLC, a Washington limited liability company ("we", "our", or "us").
 
@@ -17,7 +17,7 @@ By downloading, installing, or using Spark & Splash Lab, you agree to be bound b
 Spark & Splash Lab is an educational app designed for children ages 4–5 that teaches physics and electrical engineering concepts through play. The App includes:
 
 - Two interactive lab rooms (Motion Playground and Circuit Builder)
-- 12 guided missions across physics and circuit topics
+- 18 guided missions across physics and circuit topics
 - Free play mode in each lab room
 - Collectible sticker rewards for completed missions
 - A parent dashboard with audio and progress controls
@@ -44,9 +44,7 @@ The App, including its design, code, illustrations, animations, and educational 
 
 ## 6. Purchases
 
-Spark & Splash Lab is a paid app. All purchases are processed through Apple's App Store and are subject to [Apple's Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/). Refund requests should be directed to Apple, as they process all payments.
-
-There are no in-app purchases or subscriptions.
+Spark & Splash Lab is free, with no in-app purchases or subscriptions. Downloads go through Apple's App Store and are subject to [Apple's Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/).
 
 ---
 
@@ -70,7 +68,7 @@ To the maximum extent permitted by law, we are not liable for any indirect, inci
 
 ## 9. Children's Use
 
-Spark & Splash Lab is designed for children ages 4–5. We recommend that children use the App under parental supervision. A parent gate protects access to settings and external links.
+Spark & Splash Lab is designed for children ages 4–5. We recommend that children use the App under parental supervision. A parent gate protects the settings, the parent dashboard, and the progress reset.
 
 ---
 

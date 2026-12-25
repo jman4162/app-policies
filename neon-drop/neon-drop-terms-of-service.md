@@ -1,6 +1,6 @@
 # Terms of Service for Neon Drop
 
-**Last updated:** July 3, 2026
+**Last updated:** December 25, 2026
 
 ## Agreement to Terms
 
@@ -30,7 +30,7 @@ All content, features, and functionality of Neon Drop, including but not limited
 
 ## In-App Purchases
 
-The app may offer in-app purchases. All purchases are processed by Apple and are subject to Apple's App Store Terms of Service. All sales are final. We do not offer refunds; please contact Apple for any purchase-related issues.
+The app is free. It has no in-app purchases.
 
 ## Disclaimer of Warranties
 

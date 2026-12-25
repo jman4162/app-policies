@@ -1,6 +1,6 @@
 # Privacy Policy for Neon Drop
 
-**Last updated:** July 3, 2026
+**Last updated:** December 25, 2026
 
 ## Summary
 
@@ -37,7 +37,7 @@ Neon Drop does not integrate with any third-party analytics, advertising, or tra
 
 ## In-App Purchases
 
-If you make in-app purchases, the transaction is handled entirely by Apple through the App Store. We do not have access to your payment information. Please refer to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) for information about how Apple handles payment data.
+The app is free. It has no in-app purchases.
 
 ## Children's Privacy
 
